@@ -1,0 +1,363 @@
+body {
+    background-color: rgb(253, 247, 252);
+    color: #40334d;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+nav {
+    background-color: #e8d9f5;
+    padding: 20px;
+}
+nav a {
+    color: #51346b;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+.links{
+    color: blue;
+    font-weight: bold;
+    display: block;
+}
+.links:hover {
+    color: #a45b91;
+    text-decoration: none;
+}
+h1 {
+    color: #75458b;
+    margin-top: 30px;
+}
+h2 {
+    color: #a45b91;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 30px;
+}
+.profile-img {
+    width: 200px;
+    border-radius: 50%;
+}
+p {
+    font-size: 16px;
+    line-height: 2;
+}
+.home-buttons {
+    margin: 30px;
+}
+.home-buttons a {
+    display: inline-block;
+    background-color: #a45b91;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 3px 3px 6px gray;
+}
+.home-buttons a:hover {
+    background-color: #75458b;
+     outline: 2px solid dimgray;
+}
+footer {
+    background-color: #e8d9f5;
+    padding: 10px;
+    margin-top: 40px;
+}
+.about-content,
+.projects-content,
+.learning-content,
+.interest-content,
+.goals-content,
+.tools-content,
+.education-content{
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+
+/* About page  */
+.about-content p {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+
+/* Education page */
+.education-content {
+    text-align: left;
+}
+.course-table {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+.education-content h2 {
+    text-align: left;
+}
+
+.education p {
+    text-align: left;
+   line-height: 2;
+}
+
+.course-table th,
+.course-table td {
+    border: 1px solid #c9acd9;
+    padding: 12px;
+}
+
+.course-table th {
+    background-color: #e8d9f5;
+    color: #51346b;
+}
+
+.course-table td {
+    background-color: white;
+}
+.heading{
+    text-align: left;
+    margin-left: 50px;
+}
+
+
+/*skills page*/
+.content {
+    max-width: 800px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+.content p {
+    text-align: left;
+    line-height: 2;
+}
+.content h2 {
+    text-align: left;
+    margin-top: 30px;
+}
+.content ul {
+    text-align: left;
+    line-height: 2;
+}
+
+
+
+/*projects page*/
+.projects-content p {
+    text-align: left;
+    line-height: 2;
+}
+
+.projects-content h2 {
+    text-align: left;
+    margin-top: 30px;
+}
+
+
+/*learning-journey page*/
+.learning-content p {
+    text-align: left;
+    line-height: 2;
+}
+
+.learning-content h2 {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.learning-content ul {
+    text-align: left;
+    line-height: 2;
+    list-style-type: circle;
+}
+
+.learning-content img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px;
+}
+.learning-link{
+    list-style-type: circle;
+    color: blue;
+}
+
+
+/*Interests page*/
+.interest-content p {
+    text-align: left;
+    line-height: 2;
+}
+
+.interest-content h2 {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.interest-content ul {
+    text-align: left;
+    line-height: 2;
+}
+
+
+/*golas page*/
+.goals-content p {
+    text-align: left;
+    line-height: 2;
+}
+
+.goals-content h2 {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.goals-content ul {
+    width: fit-content;
+    margin: 10px auto;
+    text-align: left;
+    line-height: 2;
+}
+
+
+/*contact page*/
+
+.contact-content {
+    max-width: 90%;
+    max-width:760px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.contact-content p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+.contact-content h2 {
+    text-align: left;
+    color: #75458b;
+    margin-top: 10px;
+}
+
+.contact-content h3 {
+    text-align: left;
+    color: #75458b;
+    margin-bottom: 5px;
+}
+
+
+/* Contact Information */
+
+.contact-info {
+    float: left;
+    width: 38%;
+    background-color: lavenderblush;
+    padding: 15px;
+    border: 1px solid thistle;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.contact-form {
+    float: right;
+    width: 58%;
+    background-color: lavenderblush;
+    padding: 20px;
+    border: 1px solid thistle;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.contact-form form {
+    width: 100%;
+    text-align: left;
+}
+
+.contact-form fieldset {
+    border: 1px solid thistle;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.contact-form legend {
+    color: #75458b;
+    font-weight: bold;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid thistle;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form input[type="submit"],
+.contact-form input[type="reset"] {
+    background-color: #a45b91;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 15px 5px 0 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover,
+.contact-form input[type="reset"]:hover {
+    background-color: #75458b;
+}
+
+/* Clear Float */
+
+.clear {
+    clear: both;
+}
+.contact-info img {
+    width: 45px;
+    height: 40px;
+    
+}
+
+
+/*tools and technology page*/
+.tools-content h1 {
+    text-align: left;
+    
+    margin-top: 10px;
+}
+
+.tools-content h2 {
+    
+    margin-top: 25px;
+    text-align: left;
+}
+
+.tools-content p {
+    text-align: left;
+    line-height: 1.8;
+}
+
+
+.tool-image {
+    width: 80px;
+    height: auto;
+    display: block;
+    margin-left: 15px 0;
+}
